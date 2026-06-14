@@ -50,7 +50,7 @@ The production prompts, SQL queries, and institutional code lists are intentiona
 
 ## Citation
 
-If you use this code, please cite the associated medRxiv preprint (citation to be added).
+If you use this code, please cite the associated publication (citation to be added).
 
 ## License
 
