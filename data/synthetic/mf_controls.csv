@@ -1,0 +1,57 @@
+patient_id,report_date,pathology_report_text,clinical_note_date,clinical_note_text
+1000031,2023-08-10,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected MF. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""MF Diagnosis (Report)"": ""No"", ""Hypercellularity Status (Report)"": ""No"", ""Percentage Cellularity (Report)"": 60, ""Megakaryocyte Proliferation (Report)"": ""No"", ""Megakaryocyte Atypia (Report)"": ""No"", ""Fibrosis Grade (Report)"": 0, ""Reactive Fibrosis (Report)"": ""No"", ""JAK2 mutation (Report)"": ""No"", ""CALR mutation (Report)"": ""No"", ""CALR-1 mutation (Report)"": ""No"", ""MPL mutation (Report)"": ""No"", ""ASXL1 mutation (Report)"": ""Yes"", ""EZH2 mutation (Report)"": ""No"", ""TET2 mutation (Report)"": ""No"", ""SRSF2 mutation (Report)"": ""No"", ""IDH1/2 mutation (Report)"": ""No"", ""SF3B1 mutation (Report)"": ""No"", ""Unfavorable Karyotype (Report)"": ""No"", ""Very high risk Karyotype (Report)"": ""No"", ""Hemoglobin (g/dL) (Report)"": 12.4, ""WBC Count (10^(9)/L) (Report)"": 8.8, ""LDH (IU/L) (Report)"": 192, ""Circulating Blasts (%) (Report)"": 0}
+",,
+1000032,2023-04-09,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected MF. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""MF Diagnosis (Report)"": ""No"", ""Hypercellularity Status (Report)"": ""Yes"", ""Percentage Cellularity (Report)"": 60, ""Megakaryocyte Proliferation (Report)"": ""No"", ""Megakaryocyte Atypia (Report)"": ""No"", ""Fibrosis Grade (Report)"": 0, ""Reactive Fibrosis (Report)"": ""No"", ""JAK2 mutation (Report)"": ""No"", ""CALR mutation (Report)"": ""No"", ""CALR-1 mutation (Report)"": ""No"", ""MPL mutation (Report)"": ""No"", ""ASXL1 mutation (Report)"": ""Yes"", ""EZH2 mutation (Report)"": ""No"", ""TET2 mutation (Report)"": ""No"", ""SRSF2 mutation (Report)"": ""No"", ""IDH1/2 mutation (Report)"": ""No"", ""SF3B1 mutation (Report)"": ""No"", ""Unfavorable Karyotype (Report)"": ""No"", ""Very high risk Karyotype (Report)"": ""No"", ""Hemoglobin (g/dL) (Report)"": 12.1, ""WBC Count (10^(9)/L) (Report)"": 6.4, ""LDH (IU/L) (Report)"": 170, ""Circulating Blasts (%) (Report)"": 1}
+",,
+1000033,2023-06-20,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected MF. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""MF Diagnosis (Report)"": ""No"", ""Hypercellularity Status (Report)"": ""Yes"", ""Percentage Cellularity (Report)"": 70, ""Megakaryocyte Proliferation (Report)"": ""No"", ""Megakaryocyte Atypia (Report)"": ""No"", ""Fibrosis Grade (Report)"": 1, ""Reactive Fibrosis (Report)"": ""No"", ""JAK2 mutation (Report)"": ""No"", ""CALR mutation (Report)"": ""No"", ""CALR-1 mutation (Report)"": ""No"", ""MPL mutation (Report)"": ""No"", ""ASXL1 mutation (Report)"": ""No"", ""EZH2 mutation (Report)"": ""No"", ""TET2 mutation (Report)"": ""No"", ""SRSF2 mutation (Report)"": ""No"", ""IDH1/2 mutation (Report)"": ""No"", ""SF3B1 mutation (Report)"": ""No"", ""Unfavorable Karyotype (Report)"": ""No"", ""Very high risk Karyotype (Report)"": ""No"", ""Hemoglobin (g/dL) (Report)"": 12.8, ""WBC Count (10^(9)/L) (Report)"": 7.7, ""LDH (IU/L) (Report)"": 181, ""Circulating Blasts (%) (Report)"": 0}
+",2023-06-20,"SYNTHETIC CLINICAL NOTE (demo data, not real PHI).
+Patient with suspected MF. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""MF Diagnosis (Note)"": ""No"", ""Hypercellularity Status (Notes)"": ""Yes"", ""Percentage Cellularity (Notes)"": 70, ""Constitutional Symptoms (Notes)"": ""No"", ""Splenomegaly (Notes)"": ""Yes"", ""Megakaryocyte Proliferation (Notes)"": ""No"", ""Megakaryocyte Atypia (Notes)"": ""No"", ""Fibrosis Grade (Notes)"": 1, ""Reactive Fibrosis (Notes)"": ""No"", ""JAK2 mutation (Notes)"": ""No"", ""CALR mutation (Notes)"": ""No"", ""CALR-1 mutation (Notes)"": ""No"", ""MPL mutation (Notes)"": ""No"", ""ASXL1 mutation (Notes)"": ""No"", ""EZH2 mutation (Notes)"": ""No"", ""TET2 mutation (Notes)"": ""No"", ""SRSF2 mutation (Notes)"": ""No"", ""IDH1/2 mutation (Notes)"": ""No"", ""SF3B1 mutation (Notes)"": ""No"", ""Unfavorable Karyotype (Notes)"": ""No"", ""Very high risk Karyotype (Notes)"": ""No"", ""Hemoglobin (g/dL) (Notes)"": ""NA"", ""WBC Count (10^(9)/L) (Notes)"": 7.7, ""LDH (IU/L) (Notes)"": 181, ""Circulating Blasts (%) (Notes)"": 0}
+"
+1000034,2023-02-11,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected MF. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""MF Diagnosis (Report)"": ""No"", ""Hypercellularity Status (Report)"": ""No"", ""Percentage Cellularity (Report)"": 70, ""Megakaryocyte Proliferation (Report)"": ""No"", ""Megakaryocyte Atypia (Report)"": ""No"", ""Fibrosis Grade (Report)"": 1, ""Reactive Fibrosis (Report)"": ""No"", ""JAK2 mutation (Report)"": ""No"", ""CALR mutation (Report)"": ""No"", ""CALR-1 mutation (Report)"": ""No"", ""MPL mutation (Report)"": ""No"", ""ASXL1 mutation (Report)"": ""No"", ""EZH2 mutation (Report)"": ""No"", ""TET2 mutation (Report)"": ""No"", ""SRSF2 mutation (Report)"": ""No"", ""IDH1/2 mutation (Report)"": ""No"", ""SF3B1 mutation (Report)"": ""No"", ""Unfavorable Karyotype (Report)"": ""Yes"", ""Very high risk Karyotype (Report)"": ""No"", ""Hemoglobin (g/dL) (Report)"": 13.2, ""WBC Count (10^(9)/L) (Report)"": 7.5, ""LDH (IU/L) (Report)"": 196, ""Circulating Blasts (%) (Report)"": 1}
+",2023-02-11,"SYNTHETIC CLINICAL NOTE (demo data, not real PHI).
+Patient with suspected MF. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""MF Diagnosis (Note)"": ""No"", ""Hypercellularity Status (Notes)"": ""No"", ""Percentage Cellularity (Notes)"": 70, ""Constitutional Symptoms (Notes)"": ""No"", ""Splenomegaly (Notes)"": ""No"", ""Megakaryocyte Proliferation (Notes)"": ""No"", ""Megakaryocyte Atypia (Notes)"": ""No"", ""Fibrosis Grade (Notes)"": 1, ""Reactive Fibrosis (Notes)"": ""No"", ""JAK2 mutation (Notes)"": ""No"", ""CALR mutation (Notes)"": ""No"", ""CALR-1 mutation (Notes)"": ""No"", ""MPL mutation (Notes)"": ""No"", ""ASXL1 mutation (Notes)"": ""No"", ""EZH2 mutation (Notes)"": ""No"", ""TET2 mutation (Notes)"": ""No"", ""SRSF2 mutation (Notes)"": ""No"", ""IDH1/2 mutation (Notes)"": ""No"", ""SF3B1 mutation (Notes)"": ""No"", ""Unfavorable Karyotype (Notes)"": ""Yes"", ""Very high risk Karyotype (Notes)"": ""No"", ""Hemoglobin (g/dL) (Notes)"": ""NA"", ""WBC Count (10^(9)/L) (Notes)"": 7.5, ""LDH (IU/L) (Notes)"": 196, ""Circulating Blasts (%) (Notes)"": 1}
+"
+1000035,2023-01-18,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected MF. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""MF Diagnosis (Report)"": ""No"", ""Hypercellularity Status (Report)"": ""Yes"", ""Percentage Cellularity (Report)"": ""NA"", ""Megakaryocyte Proliferation (Report)"": ""No"", ""Megakaryocyte Atypia (Report)"": ""No"", ""Fibrosis Grade (Report)"": 0, ""Reactive Fibrosis (Report)"": ""No"", ""JAK2 mutation (Report)"": ""No"", ""CALR mutation (Report)"": ""No"", ""CALR-1 mutation (Report)"": ""No"", ""MPL mutation (Report)"": ""No"", ""ASXL1 mutation (Report)"": ""No"", ""EZH2 mutation (Report)"": ""No"", ""TET2 mutation (Report)"": ""No"", ""SRSF2 mutation (Report)"": ""No"", ""IDH1/2 mutation (Report)"": ""No"", ""SF3B1 mutation (Report)"": ""No"", ""Unfavorable Karyotype (Report)"": ""Yes"", ""Very high risk Karyotype (Report)"": ""No"", ""Hemoglobin (g/dL) (Report)"": 14.9, ""WBC Count (10^(9)/L) (Report)"": 8.0, ""LDH (IU/L) (Report)"": 167, ""Circulating Blasts (%) (Report)"": 0}
+",2023-01-18,"SYNTHETIC CLINICAL NOTE (demo data, not real PHI).
+Patient with suspected MF. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""MF Diagnosis (Note)"": ""No"", ""Hypercellularity Status (Notes)"": ""Yes"", ""Percentage Cellularity (Notes)"": ""NA"", ""Constitutional Symptoms (Notes)"": ""No"", ""Splenomegaly (Notes)"": ""No"", ""Megakaryocyte Proliferation (Notes)"": ""No"", ""Megakaryocyte Atypia (Notes)"": ""No"", ""Fibrosis Grade (Notes)"": 0, ""Reactive Fibrosis (Notes)"": ""No"", ""JAK2 mutation (Notes)"": ""No"", ""CALR mutation (Notes)"": ""No"", ""CALR-1 mutation (Notes)"": ""No"", ""MPL mutation (Notes)"": ""No"", ""ASXL1 mutation (Notes)"": ""No"", ""EZH2 mutation (Notes)"": ""No"", ""TET2 mutation (Notes)"": ""No"", ""SRSF2 mutation (Notes)"": ""No"", ""IDH1/2 mutation (Notes)"": ""No"", ""SF3B1 mutation (Notes)"": ""No"", ""Unfavorable Karyotype (Notes)"": ""Yes"", ""Very high risk Karyotype (Notes)"": ""No"", ""Hemoglobin (g/dL) (Notes)"": ""NA"", ""WBC Count (10^(9)/L) (Notes)"": 8.0, ""LDH (IU/L) (Notes)"": ""NA"", ""Circulating Blasts (%) (Notes)"": 0}
+"
+1000036,2023-10-22,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected MF. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""MF Diagnosis (Report)"": ""No"", ""Hypercellularity Status (Report)"": ""Yes"", ""Percentage Cellularity (Report)"": ""NA"", ""Megakaryocyte Proliferation (Report)"": ""No"", ""Megakaryocyte Atypia (Report)"": ""No"", ""Fibrosis Grade (Report)"": 0, ""Reactive Fibrosis (Report)"": ""No"", ""JAK2 mutation (Report)"": ""No"", ""CALR mutation (Report)"": ""No"", ""CALR-1 mutation (Report)"": ""No"", ""MPL mutation (Report)"": ""No"", ""ASXL1 mutation (Report)"": ""No"", ""EZH2 mutation (Report)"": ""No"", ""TET2 mutation (Report)"": ""No"", ""SRSF2 mutation (Report)"": ""No"", ""IDH1/2 mutation (Report)"": ""No"", ""SF3B1 mutation (Report)"": ""No"", ""Unfavorable Karyotype (Report)"": ""No"", ""Very high risk Karyotype (Report)"": ""No"", ""Hemoglobin (g/dL) (Report)"": 14.8, ""WBC Count (10^(9)/L) (Report)"": 7.5, ""LDH (IU/L) (Report)"": 207, ""Circulating Blasts (%) (Report)"": 1}
+",2023-10-22,"SYNTHETIC CLINICAL NOTE (demo data, not real PHI).
+Patient with suspected MF. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""MF Diagnosis (Note)"": ""No"", ""Hypercellularity Status (Notes)"": ""Yes"", ""Percentage Cellularity (Notes)"": ""NA"", ""Constitutional Symptoms (Notes)"": ""Yes"", ""Splenomegaly (Notes)"": ""No"", ""Megakaryocyte Proliferation (Notes)"": ""No"", ""Megakaryocyte Atypia (Notes)"": ""No"", ""Fibrosis Grade (Notes)"": 0, ""Reactive Fibrosis (Notes)"": ""No"", ""JAK2 mutation (Notes)"": ""No"", ""CALR mutation (Notes)"": ""No"", ""CALR-1 mutation (Notes)"": ""No"", ""MPL mutation (Notes)"": ""No"", ""ASXL1 mutation (Notes)"": ""No"", ""EZH2 mutation (Notes)"": ""No"", ""TET2 mutation (Notes)"": ""No"", ""SRSF2 mutation (Notes)"": ""No"", ""IDH1/2 mutation (Notes)"": ""No"", ""SF3B1 mutation (Notes)"": ""No"", ""Unfavorable Karyotype (Notes)"": ""No"", ""Very high risk Karyotype (Notes)"": ""No"", ""Hemoglobin (g/dL) (Notes)"": ""NA"", ""WBC Count (10^(9)/L) (Notes)"": 7.5, ""LDH (IU/L) (Notes)"": ""NA"", ""Circulating Blasts (%) (Notes)"": 1}
+"

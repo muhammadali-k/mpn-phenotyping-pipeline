@@ -1,0 +1,67 @@
+patient_id,report_date,pathology_report_text,clinical_note_date,clinical_note_text
+1000013,2023-09-15,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected ET. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""ET Diagnosis (Report)"": ""Yes"", ""Hypercellularity Status (Report)"": ""No"", ""Percentage Cellularity (Report)"": 70, ""Megakaryocyte Proliferation (Report)"": ""Yes"", ""Megakaryocyte Atypia (Report)"": ""Yes"", ""Fibrosis Grade (Report)"": 1, ""JAK2 mutation (Report)"": ""Yes"", ""CALR mutation (Report)"": ""No"", ""MPL mutation (Report)"": ""No"", ""ASXL1 mutation (Report)"": ""No"", ""EZH2 mutation (Report)"": ""No"", ""TET2 mutation (Report)"": ""No"", ""IDH1/2 mutation (Report)"": ""No"", ""SRSF2 mutation (Report)"": ""No"", ""SF3B1 mutation (Report)"": ""No"", ""Platelet Count (10^(9)/L) (Report)"": 549, ""Hemoglobin (g/dL) (Report)"": 14.0, ""WBC Count (10^(9)/L) (Report)"": 7.6, ""LDH (IU/L) (Report)"": 154}
+",2023-09-15,"SYNTHETIC CLINICAL NOTE (demo data, not real PHI).
+Patient with suspected ET. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""ET Diagnosis (Note)"": ""Yes"", ""Hypercellularity Status (Notes)"": ""No"", ""Percentage Cellularity (Notes)"": 70, ""Thrombotic Event History (Notes)"": ""No"", ""Splenomegaly (Notes)"": ""Yes"", ""Megakaryocyte Proliferation (Notes)"": ""Yes"", ""Megakaryocyte Atypia (Notes)"": ""Yes"", ""Fibrosis Grade (Notes)"": 1, ""JAK2 mutation (Notes)"": ""Yes"", ""CALR mutation (Notes)"": ""No"", ""MPL mutation (Notes)"": ""No"", ""ASXL1 mutation (Notes)"": ""No"", ""EZH2 mutation (Notes)"": ""No"", ""TET2 mutation (Notes)"": ""No"", ""IDH1/2 mutation (Notes)"": ""No"", ""SRSF2 mutation (Notes)"": ""No"", ""SF3B1 mutation (Notes)"": ""No"", ""Platelet Count (10^(9)/L) (Notes)"": ""NA"", ""Hemoglobin (g/dL) (Notes)"": ""NA"", ""WBC Count (10^(9)/L) (Notes)"": 7.6, ""LDH (IU/L) (Notes)"": 154}
+"
+1000014,2023-07-23,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected ET. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""ET Diagnosis (Report)"": ""Yes"", ""Hypercellularity Status (Report)"": ""No"", ""Percentage Cellularity (Report)"": 60, ""Megakaryocyte Proliferation (Report)"": ""Yes"", ""Megakaryocyte Atypia (Report)"": ""Yes"", ""Fibrosis Grade (Report)"": 1, ""JAK2 mutation (Report)"": ""Yes"", ""CALR mutation (Report)"": ""No"", ""MPL mutation (Report)"": ""No"", ""ASXL1 mutation (Report)"": ""No"", ""EZH2 mutation (Report)"": ""No"", ""TET2 mutation (Report)"": ""No"", ""IDH1/2 mutation (Report)"": ""No"", ""SRSF2 mutation (Report)"": ""No"", ""SF3B1 mutation (Report)"": ""No"", ""Platelet Count (10^(9)/L) (Report)"": 853, ""Hemoglobin (g/dL) (Report)"": 14.7, ""WBC Count (10^(9)/L) (Report)"": 5.7, ""LDH (IU/L) (Report)"": 150}
+",2023-07-23,"SYNTHETIC CLINICAL NOTE (demo data, not real PHI).
+Patient with suspected ET. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""ET Diagnosis (Note)"": ""Yes"", ""Hypercellularity Status (Notes)"": ""No"", ""Percentage Cellularity (Notes)"": 60, ""Thrombotic Event History (Notes)"": ""Yes"", ""Splenomegaly (Notes)"": ""No"", ""Megakaryocyte Proliferation (Notes)"": ""Yes"", ""Megakaryocyte Atypia (Notes)"": ""Yes"", ""Fibrosis Grade (Notes)"": 1, ""JAK2 mutation (Notes)"": ""Yes"", ""CALR mutation (Notes)"": ""No"", ""MPL mutation (Notes)"": ""No"", ""ASXL1 mutation (Notes)"": ""No"", ""EZH2 mutation (Notes)"": ""No"", ""TET2 mutation (Notes)"": ""No"", ""IDH1/2 mutation (Notes)"": ""No"", ""SRSF2 mutation (Notes)"": ""No"", ""SF3B1 mutation (Notes)"": ""No"", ""Platelet Count (10^(9)/L) (Notes)"": 853, ""Hemoglobin (g/dL) (Notes)"": 14.7, ""WBC Count (10^(9)/L) (Notes)"": 5.7, ""LDH (IU/L) (Notes)"": 150}
+"
+1000015,2023-10-02,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected ET. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""ET Diagnosis (Report)"": ""Yes"", ""Hypercellularity Status (Report)"": ""No"", ""Percentage Cellularity (Report)"": ""NA"", ""Megakaryocyte Proliferation (Report)"": ""Yes"", ""Megakaryocyte Atypia (Report)"": ""Yes"", ""Fibrosis Grade (Report)"": 1, ""JAK2 mutation (Report)"": ""No"", ""CALR mutation (Report)"": ""Yes"", ""MPL mutation (Report)"": ""No"", ""ASXL1 mutation (Report)"": ""Yes"", ""EZH2 mutation (Report)"": ""No"", ""TET2 mutation (Report)"": ""No"", ""IDH1/2 mutation (Report)"": ""No"", ""SRSF2 mutation (Report)"": ""No"", ""SF3B1 mutation (Report)"": ""No"", ""Platelet Count (10^(9)/L) (Report)"": 901, ""Hemoglobin (g/dL) (Report)"": 12.2, ""WBC Count (10^(9)/L) (Report)"": 5.3, ""LDH (IU/L) (Report)"": 210}
+",2023-10-02,"SYNTHETIC CLINICAL NOTE (demo data, not real PHI).
+Patient with suspected ET. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""ET Diagnosis (Note)"": ""Yes"", ""Hypercellularity Status (Notes)"": ""No"", ""Percentage Cellularity (Notes)"": ""NA"", ""Thrombotic Event History (Notes)"": ""Yes"", ""Splenomegaly (Notes)"": ""Yes"", ""Megakaryocyte Proliferation (Notes)"": ""Yes"", ""Megakaryocyte Atypia (Notes)"": ""Yes"", ""Fibrosis Grade (Notes)"": 1, ""JAK2 mutation (Notes)"": ""No"", ""CALR mutation (Notes)"": ""Yes"", ""MPL mutation (Notes)"": ""No"", ""ASXL1 mutation (Notes)"": ""Yes"", ""EZH2 mutation (Notes)"": ""No"", ""TET2 mutation (Notes)"": ""No"", ""IDH1/2 mutation (Notes)"": ""No"", ""SRSF2 mutation (Notes)"": ""No"", ""SF3B1 mutation (Notes)"": ""No"", ""Platelet Count (10^(9)/L) (Notes)"": 901, ""Hemoglobin (g/dL) (Notes)"": 12.2, ""WBC Count (10^(9)/L) (Notes)"": 5.3, ""LDH (IU/L) (Notes)"": 210}
+"
+1000016,2023-03-15,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected ET. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""ET Diagnosis (Report)"": ""Yes"", ""Hypercellularity Status (Report)"": ""No"", ""Percentage Cellularity (Report)"": 60, ""Megakaryocyte Proliferation (Report)"": ""Yes"", ""Megakaryocyte Atypia (Report)"": ""Yes"", ""Fibrosis Grade (Report)"": 1, ""JAK2 mutation (Report)"": ""No"", ""CALR mutation (Report)"": ""Yes"", ""MPL mutation (Report)"": ""No"", ""ASXL1 mutation (Report)"": ""No"", ""EZH2 mutation (Report)"": ""No"", ""TET2 mutation (Report)"": ""No"", ""IDH1/2 mutation (Report)"": ""No"", ""SRSF2 mutation (Report)"": ""No"", ""SF3B1 mutation (Report)"": ""No"", ""Platelet Count (10^(9)/L) (Report)"": 896, ""Hemoglobin (g/dL) (Report)"": 12.2, ""WBC Count (10^(9)/L) (Report)"": 5.9, ""LDH (IU/L) (Report)"": 169}
+",2023-03-15,"SYNTHETIC CLINICAL NOTE (demo data, not real PHI).
+Patient with suspected ET. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""ET Diagnosis (Note)"": ""Yes"", ""Hypercellularity Status (Notes)"": ""No"", ""Percentage Cellularity (Notes)"": 60, ""Thrombotic Event History (Notes)"": ""No"", ""Splenomegaly (Notes)"": ""No"", ""Megakaryocyte Proliferation (Notes)"": ""Yes"", ""Megakaryocyte Atypia (Notes)"": ""Yes"", ""Fibrosis Grade (Notes)"": 1, ""JAK2 mutation (Notes)"": ""No"", ""CALR mutation (Notes)"": ""Yes"", ""MPL mutation (Notes)"": ""No"", ""ASXL1 mutation (Notes)"": ""No"", ""EZH2 mutation (Notes)"": ""No"", ""TET2 mutation (Notes)"": ""No"", ""IDH1/2 mutation (Notes)"": ""No"", ""SRSF2 mutation (Notes)"": ""No"", ""SF3B1 mutation (Notes)"": ""No"", ""Platelet Count (10^(9)/L) (Notes)"": 896, ""Hemoglobin (g/dL) (Notes)"": 12.2, ""WBC Count (10^(9)/L) (Notes)"": 5.9, ""LDH (IU/L) (Notes)"": 169}
+"
+1000017,2023-11-14,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected ET. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""ET Diagnosis (Report)"": ""Yes"", ""Hypercellularity Status (Report)"": ""Yes"", ""Percentage Cellularity (Report)"": ""NA"", ""Megakaryocyte Proliferation (Report)"": ""Yes"", ""Megakaryocyte Atypia (Report)"": ""Yes"", ""Fibrosis Grade (Report)"": 1, ""JAK2 mutation (Report)"": ""No"", ""CALR mutation (Report)"": ""Yes"", ""MPL mutation (Report)"": ""No"", ""ASXL1 mutation (Report)"": ""No"", ""EZH2 mutation (Report)"": ""No"", ""TET2 mutation (Report)"": ""No"", ""IDH1/2 mutation (Report)"": ""No"", ""SRSF2 mutation (Report)"": ""No"", ""SF3B1 mutation (Report)"": ""No"", ""Platelet Count (10^(9)/L) (Report)"": 909, ""Hemoglobin (g/dL) (Report)"": 12.6, ""WBC Count (10^(9)/L) (Report)"": 7.5, ""LDH (IU/L) (Report)"": 168}
+",2023-11-14,"SYNTHETIC CLINICAL NOTE (demo data, not real PHI).
+Patient with suspected ET. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""ET Diagnosis (Note)"": ""Yes"", ""Hypercellularity Status (Notes)"": ""Yes"", ""Percentage Cellularity (Notes)"": ""NA"", ""Thrombotic Event History (Notes)"": ""Yes"", ""Splenomegaly (Notes)"": ""Yes"", ""Megakaryocyte Proliferation (Notes)"": ""Yes"", ""Megakaryocyte Atypia (Notes)"": ""Yes"", ""Fibrosis Grade (Notes)"": 1, ""JAK2 mutation (Notes)"": ""No"", ""CALR mutation (Notes)"": ""Yes"", ""MPL mutation (Notes)"": ""No"", ""ASXL1 mutation (Notes)"": ""No"", ""EZH2 mutation (Notes)"": ""No"", ""TET2 mutation (Notes)"": ""No"", ""IDH1/2 mutation (Notes)"": ""No"", ""SRSF2 mutation (Notes)"": ""No"", ""SF3B1 mutation (Notes)"": ""No"", ""Platelet Count (10^(9)/L) (Notes)"": 909, ""Hemoglobin (g/dL) (Notes)"": ""NA"", ""WBC Count (10^(9)/L) (Notes)"": ""NA"", ""LDH (IU/L) (Notes)"": ""NA""}
+"
+1000018,2023-02-12,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected ET. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""ET Diagnosis (Report)"": ""Yes"", ""Hypercellularity Status (Report)"": ""No"", ""Percentage Cellularity (Report)"": 60, ""Megakaryocyte Proliferation (Report)"": ""Yes"", ""Megakaryocyte Atypia (Report)"": ""Yes"", ""Fibrosis Grade (Report)"": 0, ""JAK2 mutation (Report)"": ""Yes"", ""CALR mutation (Report)"": ""No"", ""MPL mutation (Report)"": ""No"", ""ASXL1 mutation (Report)"": ""No"", ""EZH2 mutation (Report)"": ""No"", ""TET2 mutation (Report)"": ""No"", ""IDH1/2 mutation (Report)"": ""No"", ""SRSF2 mutation (Report)"": ""No"", ""SF3B1 mutation (Report)"": ""No"", ""Platelet Count (10^(9)/L) (Report)"": 595, ""Hemoglobin (g/dL) (Report)"": 12.4, ""WBC Count (10^(9)/L) (Report)"": 6.2, ""LDH (IU/L) (Report)"": 213}
+",2023-02-12,"SYNTHETIC CLINICAL NOTE (demo data, not real PHI).
+Patient with suspected ET. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""ET Diagnosis (Note)"": ""Yes"", ""Hypercellularity Status (Notes)"": ""No"", ""Percentage Cellularity (Notes)"": 60, ""Thrombotic Event History (Notes)"": ""No"", ""Splenomegaly (Notes)"": ""No"", ""Megakaryocyte Proliferation (Notes)"": ""Yes"", ""Megakaryocyte Atypia (Notes)"": ""Yes"", ""Fibrosis Grade (Notes)"": 0, ""JAK2 mutation (Notes)"": ""Yes"", ""CALR mutation (Notes)"": ""No"", ""MPL mutation (Notes)"": ""No"", ""ASXL1 mutation (Notes)"": ""No"", ""EZH2 mutation (Notes)"": ""No"", ""TET2 mutation (Notes)"": ""No"", ""IDH1/2 mutation (Notes)"": ""No"", ""SRSF2 mutation (Notes)"": ""No"", ""SF3B1 mutation (Notes)"": ""No"", ""Platelet Count (10^(9)/L) (Notes)"": 595, ""Hemoglobin (g/dL) (Notes)"": 12.4, ""WBC Count (10^(9)/L) (Notes)"": 6.2, ""LDH (IU/L) (Notes)"": 213}
+"

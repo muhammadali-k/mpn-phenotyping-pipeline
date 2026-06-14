@@ -1,0 +1,67 @@
+patient_id,report_date,pathology_report_text,clinical_note_date,clinical_note_text
+1000001,2023-12-18,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected PV. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""PV Diagnosis (Report)"": ""Yes"", ""Hypercellularity Status (Report)"": ""Yes"", ""Percentage Cellularity (Report)"": 80, ""Trilineage Growth (Report)"": ""Yes"", ""JAK2 mutation (Report)"": ""Yes"", ""Hemoglobin (g/dL) (Report)"": 18.4, ""Hematocrit (%) (Report)"": 52.0, ""Erythropoietin (IU/L) (Report)"": 1.8}
+",2023-12-18,"SYNTHETIC CLINICAL NOTE (demo data, not real PHI).
+Patient with suspected PV. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""PV Diagnosis (Note)"": ""Yes"", ""Thrombotic Event History (Notes)"": ""No"", ""JAK2 mutation (Note)"": ""Yes"", ""Hypercellularity Status (Notes)"": ""Yes"", ""Percentage Cellularity (Notes)"": 80, ""Trilineage Growth (Notes)"": ""Yes"", ""Hemoglobin (g/dL) (Notes)"": ""NA"", ""Hematocrit (%) (Notes)"": 52.0, ""Erythropoietin (IU/L) (Notes)"": ""NA""}
+"
+1000002,2023-07-11,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected PV. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""PV Diagnosis (Report)"": ""Yes"", ""Hypercellularity Status (Report)"": ""Yes"", ""Percentage Cellularity (Report)"": 90, ""Trilineage Growth (Report)"": ""Yes"", ""JAK2 mutation (Report)"": ""Yes"", ""Hemoglobin (g/dL) (Report)"": 18.1, ""Hematocrit (%) (Report)"": 56.5, ""Erythropoietin (IU/L) (Report)"": 1.5}
+",2023-07-11,"SYNTHETIC CLINICAL NOTE (demo data, not real PHI).
+Patient with suspected PV. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""PV Diagnosis (Note)"": ""Yes"", ""Thrombotic Event History (Notes)"": ""No"", ""JAK2 mutation (Note)"": ""Yes"", ""Hypercellularity Status (Notes)"": ""Yes"", ""Percentage Cellularity (Notes)"": 90, ""Trilineage Growth (Notes)"": ""Yes"", ""Hemoglobin (g/dL) (Notes)"": ""NA"", ""Hematocrit (%) (Notes)"": ""NA"", ""Erythropoietin (IU/L) (Notes)"": 1.5}
+"
+1000003,2023-09-10,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected PV. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""PV Diagnosis (Report)"": ""Yes"", ""Hypercellularity Status (Report)"": ""Yes"", ""Percentage Cellularity (Report)"": 80, ""Trilineage Growth (Report)"": ""Yes"", ""JAK2 mutation (Report)"": ""Yes"", ""Hemoglobin (g/dL) (Report)"": 18.4, ""Hematocrit (%) (Report)"": 54.3, ""Erythropoietin (IU/L) (Report)"": 3.9}
+",2023-09-10,"SYNTHETIC CLINICAL NOTE (demo data, not real PHI).
+Patient with suspected PV. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""PV Diagnosis (Note)"": ""Yes"", ""Thrombotic Event History (Notes)"": ""Yes"", ""JAK2 mutation (Note)"": ""Yes"", ""Hypercellularity Status (Notes)"": ""Yes"", ""Percentage Cellularity (Notes)"": 80, ""Trilineage Growth (Notes)"": ""Yes"", ""Hemoglobin (g/dL) (Notes)"": 18.4, ""Hematocrit (%) (Notes)"": 54.3, ""Erythropoietin (IU/L) (Notes)"": 3.9}
+"
+1000004,2023-06-06,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected PV. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""PV Diagnosis (Report)"": ""Yes"", ""Hypercellularity Status (Report)"": ""Yes"", ""Percentage Cellularity (Report)"": 80, ""Trilineage Growth (Report)"": ""Yes"", ""JAK2 mutation (Report)"": ""Yes"", ""Hemoglobin (g/dL) (Report)"": 18.7, ""Hematocrit (%) (Report)"": 56.9, ""Erythropoietin (IU/L) (Report)"": 2.5}
+",2023-06-06,"SYNTHETIC CLINICAL NOTE (demo data, not real PHI).
+Patient with suspected PV. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""PV Diagnosis (Note)"": ""Yes"", ""Thrombotic Event History (Notes)"": ""Yes"", ""JAK2 mutation (Note)"": ""Yes"", ""Hypercellularity Status (Notes)"": ""Yes"", ""Percentage Cellularity (Notes)"": 80, ""Trilineage Growth (Notes)"": ""Yes"", ""Hemoglobin (g/dL) (Notes)"": ""NA"", ""Hematocrit (%) (Notes)"": ""NA"", ""Erythropoietin (IU/L) (Notes)"": ""NA""}
+"
+1000005,2023-06-27,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected PV. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""PV Diagnosis (Report)"": ""Yes"", ""Hypercellularity Status (Report)"": ""Yes"", ""Percentage Cellularity (Report)"": 90, ""Trilineage Growth (Report)"": ""Yes"", ""JAK2 mutation (Report)"": ""Yes"", ""Hemoglobin (g/dL) (Report)"": 17.4, ""Hematocrit (%) (Report)"": 57.4, ""Erythropoietin (IU/L) (Report)"": 3.2}
+",2023-06-27,"SYNTHETIC CLINICAL NOTE (demo data, not real PHI).
+Patient with suspected PV. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""PV Diagnosis (Note)"": ""Yes"", ""Thrombotic Event History (Notes)"": ""Yes"", ""JAK2 mutation (Note)"": ""Yes"", ""Hypercellularity Status (Notes)"": ""Yes"", ""Percentage Cellularity (Notes)"": 90, ""Trilineage Growth (Notes)"": ""Yes"", ""Hemoglobin (g/dL) (Notes)"": 17.4, ""Hematocrit (%) (Notes)"": ""NA"", ""Erythropoietin (IU/L) (Notes)"": 3.2}
+"
+1000006,2023-05-05,"SYNTHETIC PATHOLOGY REPORT (demo data, not real PHI).
+Patient with suspected PV. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""PV Diagnosis (Report)"": ""Yes"", ""Hypercellularity Status (Report)"": ""Yes"", ""Percentage Cellularity (Report)"": 90, ""Trilineage Growth (Report)"": ""Yes"", ""JAK2 mutation (Report)"": ""Yes"", ""Hemoglobin (g/dL) (Report)"": 17.3, ""Hematocrit (%) (Report)"": 54.0, ""Erythropoietin (IU/L) (Report)"": 3.7}
+",2023-05-05,"SYNTHETIC CLINICAL NOTE (demo data, not real PHI).
+Patient with suspected PV. Findings summarized for demonstration.
+
+[ANSWER_KEY]
+{""PV Diagnosis (Note)"": ""Yes"", ""Thrombotic Event History (Notes)"": ""No"", ""JAK2 mutation (Note)"": ""Yes"", ""Hypercellularity Status (Notes)"": ""Yes"", ""Percentage Cellularity (Notes)"": 90, ""Trilineage Growth (Notes)"": ""Yes"", ""Hemoglobin (g/dL) (Notes)"": ""NA"", ""Hematocrit (%) (Notes)"": 54.0, ""Erythropoietin (IU/L) (Notes)"": ""NA""}
+"
