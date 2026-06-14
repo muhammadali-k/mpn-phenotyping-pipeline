@@ -1,0 +1,8 @@
+# Tested with pandas 3.0.3 / numpy 2.4.6
+pandas>=2.0
+numpy>=1.24
+jupyter
+
+# Optional — only needed when DEMO_MODE = False (real LLM + database):
+# requests
+# google-cloud-bigquery
