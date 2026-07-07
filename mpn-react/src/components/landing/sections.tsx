@@ -26,7 +26,7 @@ export function Hero() {
           <div className="flex items-center gap-3">
             <Eyebrow>MPN Phenotyping · WHO 2022</Eyebrow>
             <span className="h-px w-8 bg-line-strong" aria-hidden />
-            <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-faint">Investigational</span>
+            <Eyebrow tone="faint">Investigational</Eyebrow>
           </div>
         </Reveal>
         <Reveal delay={0.05}>
@@ -108,7 +108,7 @@ export function HowItWorks() {
           <div className="lg:sticky lg:top-28 lg:self-start">
             <Reveal><Eyebrow>How it works</Eyebrow></Reveal>
             <Reveal delay={0.05}>
-              <h2 className="mt-4 font-display text-[38px] leading-[1.06] tracking-[-0.02em] sm:text-[44px]">Evidence is the interface.</h2>
+              <h2 className="mt-4 font-display text-[36px] leading-[1.08] tracking-[-0.02em] sm:text-[44px]">Evidence is the interface.</h2>
             </Reveal>
             <Reveal delay={0.1}>
               <p className="mt-5 max-w-[46ch] text-[15px] leading-relaxed text-muted">
@@ -151,7 +151,7 @@ export function RiskShowcase() {
       <div className={cx(container, 'py-24 lg:py-32')}>
         <Reveal><Eyebrow>Risk models</Eyebrow></Reveal>
         <Reveal delay={0.05}>
-          <h2 className="mt-4 max-w-[20ch] font-display text-[38px] leading-[1.06] tracking-[-0.02em] sm:text-[44px]">The right model, chosen for the diagnosis and the data.</h2>
+          <h2 className="mt-4 max-w-[20ch] font-display text-[36px] leading-[1.08] tracking-[-0.02em] sm:text-[44px]">The right model, chosen for the diagnosis and the data.</h2>
         </Reveal>
         <Reveal delay={0.1}>
           <p className="mt-5 max-w-[60ch] text-[15px] leading-relaxed text-muted">
@@ -160,8 +160,9 @@ export function RiskShowcase() {
         </Reveal>
 
         <Reveal delay={0.14}>
-          <div className="corners relative mt-9 overflow-hidden rounded-[10px] border border-line bg-surface">
+          <div className="corners relative mt-9 rounded-[10px] border border-line bg-surface">
             <Corners />
+            <div className="overflow-hidden rounded-[10px]">
             <div className="scroll overflow-x-auto">
               <table className="w-full min-w-[640px] text-[13.5px]">
                 <thead>
@@ -186,6 +187,7 @@ export function RiskShowcase() {
                 </tbody>
               </table>
             </div>
+            </div>
           </div>
         </Reveal>
       </div>
@@ -209,7 +211,7 @@ export function Privacy() {
             <div>
               <Reveal><Eyebrow>Privacy by architecture</Eyebrow></Reveal>
               <Reveal delay={0.05}>
-                <h2 className="mt-4 font-display text-[34px] leading-[1.08] tracking-[-0.02em] sm:text-[40px]">Your key. Your data. Nothing stored.</h2>
+                <h2 className="mt-4 font-display text-[36px] leading-[1.08] tracking-[-0.02em] sm:text-[44px]">Your key. Your data. Nothing stored.</h2>
               </Reveal>
               <Reveal delay={0.1}>
                 <p className="mt-5 max-w-[52ch] text-[15px] leading-relaxed text-muted">
@@ -224,7 +226,7 @@ export function Privacy() {
             </div>
 
             <Reveal delay={0.1}>
-              <div className="rounded-[10px] border border-line bg-surface2/50 p-5">
+              <div className="rounded-[10px] border border-line bg-surface2 p-5">
                 <div className="mb-4 font-mono text-[10.5px] uppercase tracking-[0.12em] text-faint">Data flow</div>
                 <div className="space-y-3">
                   {flow.map((f, i) => (
@@ -236,7 +238,7 @@ export function Privacy() {
                           <div className="font-mono text-[11px] text-faint">{f.sub}</div>
                         </div>
                       </div>
-                      {i < flow.length - 1 && <div className="ml-[27px] h-4 w-px bg-line-strong" aria-hidden />}
+                      {i < flow.length - 1 && <div className="ml-[25px] h-4 w-px bg-line-strong" aria-hidden />}
                     </div>
                   ))}
                 </div>
@@ -255,7 +257,7 @@ export function ClosingCTA() {
     <section className="border-b border-line">
       <div className={cx(container, 'py-24 text-center lg:py-32')}>
         <Reveal>
-          <h2 className="mx-auto max-w-[20ch] font-display text-[36px] leading-[1.1] tracking-[-0.02em] sm:text-[46px]">
+          <h2 className="mx-auto max-w-[20ch] font-display text-[36px] leading-[1.08] tracking-[-0.02em] sm:text-[44px]">
             Phenotype an MPN case in the time it takes to read the note.
           </h2>
         </Reveal>

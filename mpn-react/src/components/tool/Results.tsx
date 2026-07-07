@@ -5,16 +5,17 @@ import {
   type PrognosisTool, type SourceTag,
 } from '@/lib/engine'
 import {
-  CategoricalChip, SourceChip, SourceProvider, SourceRail, type SourceItem, type Status,
+  CategoricalChip, Eyebrow, SourceChip, SourceProvider, SourceRail, type SourceItem, type Status,
 } from '@/components/ui/primitives'
 import { cx, fmtValue } from '@/lib/util'
 
 const TIER_STATUS: Record<string, Status> = {
   vlow: 'success', low: 'success', int1: 'warn', int: 'warn', int2: 'warn', high: 'danger', vhigh: 'danger',
 }
+// Non-actionable provenance tags — teal stays reserved for actionable affordances.
 const SRC_STYLE: Record<SourceTag, string> = {
   structured: 'text-info border-info/30 bg-info/8',
-  pathology: 'text-accent border-accent/30 bg-accent-soft',
+  pathology: 'text-ink border-line-strong bg-surface2',
   note: 'text-muted border-line bg-surface2',
 }
 
@@ -41,9 +42,7 @@ export function Results({ result }: { result: ClassifyResult }) {
         <span className="cm bl" aria-hidden /><span className="cm br" aria-hidden />
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="min-w-0">
-            <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
-              {dx.whoEdition} · classification
-            </div>
+            <Eyebrow>{dx.whoEdition} · classification</Eyebrow>
             {dx.code && dx.code !== 'NONE' && (
               <div className="mt-2 font-mono text-[12px] text-muted">{dx.code}</div>
             )}
@@ -72,7 +71,7 @@ export function Results({ result }: { result: ClassifyResult }) {
             {(dx.criteria || []).map((c, i) => <CriterionRow key={i} c={c} />)}
           </ul>
           {dx.missing.length > 0 && (
-            <div className="m-4 flex gap-2.5 rounded-[8px] bg-[color-mix(in_srgb,var(--c-warn)_10%,transparent)] px-3.5 py-3 text-[12.5px] text-warn">
+            <div className="mx-5 mb-5 mt-1 flex gap-2.5 rounded-[8px] bg-[color-mix(in_srgb,var(--c-warn)_10%,transparent)] px-3.5 py-3 text-[12.5px] text-warn">
               <TriangleAlert size={16} className="mt-0.5 shrink-0" />
               <span>Missing inputs that would sharpen this call: <strong>{dx.missing.map((k) => FIELD_BY_KEY[k]?.label || k).join(', ')}</strong>.</span>
             </div>
@@ -82,7 +81,7 @@ export function Results({ result }: { result: ClassifyResult }) {
         {/* prognosis */}
         <div>
           <div className="mb-3">
-            <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">Risk stratification</div>
+            <Eyebrow>Risk stratification</Eyebrow>
             <div className="mt-1 text-[12.5px] text-faint">
               {dx.code === 'PV' ? 'Conventional PV thrombotic risk'
                 : dx.code === 'ET' ? 'Revised IPSET (thrombosis + survival)'
@@ -182,11 +181,11 @@ function RiskCard({ tool, primary, chipN }: { tool: PrognosisTool; primary: bool
   const [open, setOpen] = useState(primary)
   const status = TIER_STATUS[tool.tier] || 'neutral'
   return (
-    <div className={cx('rounded-[10px] border bg-surface', primary ? 'border-accent' : 'border-line')}>
+    <div className={cx('rounded-[10px] border bg-surface', primary ? 'border-line-strong' : 'border-line')}>
       <div className="flex flex-wrap items-center gap-2.5 border-b border-line px-4 py-3">
         <span className="text-[14.5px] font-semibold">{tool.name}</span>
         <SourceChip n={chipN} label={tool.name} />
-        {primary && <span className="rounded-[5px] border border-accent px-1.5 py-[1px] font-mono text-[9.5px] uppercase tracking-[0.08em] text-accent">Primary</span>}
+        {primary && <span className="rounded-[5px] border border-line-strong px-1.5 py-[1px] font-mono text-[9.5px] uppercase tracking-[0.08em] text-muted">Primary</span>}
         <div className="flex-1" />
         <CategoricalChip status={status}>
           {tool.category}{tool.total != null ? ` · ${tool.total} pts` : ''}

@@ -1,10 +1,21 @@
 import { createContext, useContext, useState, type ReactNode } from 'react'
 import { cx } from '@/lib/util'
 
-/* ---------------------------------------------------------------- Eyebrow */
-export function Eyebrow({ children, className }: { children: ReactNode; className?: string }) {
+/* ---------------------------------------------------------------- Eyebrow
+   The two canonical mono micro-label roles, used everywhere for consistency:
+   - Eyebrow: 11.5px / 0.14em / medium — section kickers, card eyebrows.
+   - Meta:    10.5px / 0.1em          — table headers, in-card captions, rails. */
+export function Eyebrow({ children, className, tone = 'muted' }: { children: ReactNode; className?: string; tone?: 'muted' | 'faint' }) {
   return (
-    <span className={cx('font-mono text-[11.5px] font-medium uppercase tracking-[0.14em] text-muted', className)}>
+    <span className={cx('font-mono text-[11.5px] font-medium uppercase tracking-[0.14em]', tone === 'faint' ? 'text-faint' : 'text-muted', className)}>
+      {children}
+    </span>
+  )
+}
+
+export function Meta({ children, className }: { children: ReactNode; className?: string }) {
+  return (
+    <span className={cx('font-mono text-[10.5px] uppercase tracking-[0.1em] text-faint', className)}>
       {children}
     </span>
   )
@@ -70,10 +81,10 @@ export function Button({ children, variant = 'primary', size = 'md', className, 
 }
 
 /* ---------------------------------------------------------------- StatTile */
-export function StatTile({ figure, label, className }: { figure: ReactNode; label: string; className?: string }) {
+export function StatTile({ figure, label, className, corners = false }: { figure: ReactNode; label: string; className?: string; corners?: boolean }) {
   return (
-    <div className={cx('corners relative px-6 py-8', className)}>
-      <Corners />
+    <div className={cx('relative px-6 py-8', corners && 'corners', className)}>
+      {corners && <Corners />}
       <div className="font-display text-[40px] leading-none tracking-[-0.02em] tnum">{figure}</div>
       <div className="mt-3 text-[13.5px] text-muted">{label}</div>
     </div>
@@ -138,7 +149,7 @@ export function SourceRail({ sources }: { sources: SourceItem[] }) {
   if (!sources.length) return null
   return (
     <div className="mt-4 border-t border-line pt-3">
-      <div className="mb-2 font-mono text-[10px] uppercase tracking-[0.12em] text-faint">Sources</div>
+      <Meta className="mb-2 block">Sources</Meta>
       <ul className="space-y-1.5">
         {sources.map((s) => (
           <li
@@ -162,10 +173,10 @@ export function SourceRail({ sources }: { sources: SourceItem[] }) {
 /* ---------------------------------------------------------------- StepMarker */
 export function StepMarker({ n, label, active = false }: { n: string; label: string; active?: boolean }) {
   return (
-    <div className="flex items-center gap-2.5">
+    <div className="flex items-center gap-2 sm:gap-2.5">
       <span className={cx('font-mono text-[12px] font-medium tnum', active ? 'text-accent' : 'text-faint')}>{n}</span>
-      <span className={cx('h-[1px] w-4', active ? 'bg-accent' : 'bg-line-strong')} aria-hidden />
-      <span className={cx('font-mono text-[11px] uppercase tracking-[0.12em]', active ? 'text-ink' : 'text-muted')}>{label}</span>
+      <span className={cx('h-[1px] w-3 sm:w-4', active ? 'bg-accent' : 'bg-line-strong')} aria-hidden />
+      <span className={cx('hidden font-mono text-[11px] uppercase tracking-[0.12em] sm:inline', active ? 'text-ink' : 'text-muted')}>{label}</span>
     </div>
   )
 }

@@ -89,7 +89,7 @@ export function ProviderKeyModal() {
           placeholder={provider.keyPlaceholder}
           value={cur.key}
           onChange={(e) => patch({ key: e.target.value })}
-          className="w-full rounded-[6px] border border-line-strong bg-surface2 px-3 py-2 font-mono text-[13px] outline-none transition-colors focus:border-focus focus:bg-surface"
+          className="h-10 w-full rounded-[6px] border border-line-strong bg-surface2 px-3 font-mono text-[13px] outline-none transition-colors focus:border-focus focus:bg-surface"
         />
       </label>
 
@@ -99,7 +99,7 @@ export function ProviderKeyModal() {
           list="model-list" placeholder={provider.defaultModel}
           value={cur.model}
           onChange={(e) => patch({ model: e.target.value })}
-          className="w-full rounded-[6px] border border-line-strong bg-surface2 px-3 py-2 font-mono text-[13px] outline-none transition-colors focus:border-focus focus:bg-surface"
+          className="h-10 w-full rounded-[6px] border border-line-strong bg-surface2 px-3 font-mono text-[13px] outline-none transition-colors focus:border-focus focus:bg-surface"
         />
         <datalist id="model-list">
           {provider.models.map((m) => <option key={m} value={m} />)}

@@ -214,8 +214,10 @@ export function normalizeExtraction(raw: unknown): Extraction {
     if (v === null || v === '' || (Array.isArray(v) && !v.length)) return
     out.variables[key] = v as VarValue
     const s = srcs[key]
+    // Trust the model's per-field source; otherwise default by group — marrow /
+    // pathology findings default to 'pathology', everything else to 'note'.
     if (s) out.sources[key] = s === 'pathology' ? 'pathology' : 'note'
-    else out.sources[key] = f.source === 'llm' ? 'pathology' : 'note'
+    else out.sources[key] = f.group === 'pathology' ? 'pathology' : 'note'
   })
   return out
 }
@@ -585,8 +587,17 @@ export function classify(structured: Variables, extracted: Extraction): Classify
 // ---------------------------------------------------------------- LLM (stage 1)
 export interface PromptInputs { [k: string]: VarValue | undefined; clinical_note?: string; pathology_report?: string }
 
+// Every schema field can appear in free text, so ALL are extractable. The
+// `source` designation only drives default provenance tagging and form priority
+// (a manually-entered structured value outranks an extracted note/pathology one)
+// — it must NOT gate what the model is asked for. In the original EHR pipeline
+// `struct` fields (labs, demographics, molecular) came from a database and were
+// excluded from extraction; in this web app free text is the ONLY source, so
+// they must all be extracted or the fields would stay empty.
+const EXTRACTABLE_FIELDS = FIELDS
+
 function extractionInstructions(): string {
-  return FIELDS.filter((f) => f.source !== 'struct').map((f) => {
+  return EXTRACTABLE_FIELDS.map((f) => {
     const t = f.type === 'enum' ? 'one of [' + (f.options || []).join(', ') + ']'
       : f.type === 'list' ? 'array from [' + (f.options || []).join(', ') + ']'
       : f.type === 'bool' ? 'true/false' : f.type
@@ -606,8 +617,10 @@ export function buildPrompt(inputs: PromptInputs): { system: string; user: strin
     '(myeloproliferative neoplasm) phenotyping pipeline. Read the clinical note and pathology / bone-marrow ' +
     'biopsy report and extract structured variables. Extract ONLY what is stated or directly implied; use null ' +
     'when a variable is not mentioned. Do NOT diagnose in the variables. Map every value to the exact schema keys ' +
-    'and allowed values. For each extracted variable also record its source: "pathology" if it came from the ' +
-    'pathology report, otherwise "note".'
+    'and allowed values. Extract EVERY value that appears in the text, including laboratory values ' +
+    '(hemoglobin, hematocrit, WBC, platelets, LDH), age and sex. For each extracted variable also record its ' +
+    'source: "pathology" if it came from the pathology report, otherwise "note"; if a value appears in BOTH the ' +
+    'pathology report and the clinical note, record its source as "pathology".'
   const user = '## Schema (keys → type)\n' + extractionInstructions() +
     '\n\n## Structured values already on file (for context; do not re-extract, do not contradict)\n' +
     (Object.keys(known).length ? JSON.stringify(known) : '(none)') +
@@ -625,7 +638,7 @@ export function buildPrompt(inputs: PromptInputs): { system: string; user: strin
 export function variablesJsonSchema(dialect: 'openai' | 'gemini') {
   const props: Record<string, unknown> = {}
   const order: string[] = []
-  FIELDS.filter((f) => f.source !== 'struct').forEach((f) => {
+  EXTRACTABLE_FIELDS.forEach((f) => {
     const key = f.key
     order.push(key)
     if (f.type === 'number') props[key] = { type: dialect === 'gemini' ? 'NUMBER' : 'number', description: f.label, nullable: true }
@@ -665,7 +678,7 @@ export function variablesJsonSchema(dialect: 'openai' | 'gemini') {
 
 export function anthropicToolSchema() {
   const props: Record<string, unknown> = {}
-  FIELDS.filter((f) => f.source !== 'struct').forEach((f) => {
+  EXTRACTABLE_FIELDS.forEach((f) => {
     const key = f.key
     if (f.type === 'number') props[key] = { type: ['number', 'null'], description: f.label }
     else if (f.type === 'bool') props[key] = { type: ['boolean', 'null'], description: f.label }

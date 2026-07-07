@@ -2,9 +2,10 @@ import { ChevronDown } from 'lucide-react'
 import type { Field, SourceTag, VarValue } from '@/lib/engine'
 import { cx } from '@/lib/util'
 
+// Non-actionable provenance tags — teal stays reserved for actionable affordances.
 const SRC_STYLE: Record<SourceTag, string> = {
   structured: 'text-info border-info/30 bg-info/8',
-  pathology: 'text-accent border-accent/30 bg-accent-soft',
+  pathology: 'text-ink border-line-strong bg-surface2',
   note: 'text-muted border-line bg-surface2',
 }
 
@@ -16,19 +17,22 @@ function SourceTagChip({ src }: { src: SourceTag }) {
   )
 }
 
+// Fixed-height label row so every field's control starts at the same offset,
+// keeping the two side-by-side cards aligned row-to-row.
 function Label({ field, source, id }: { field: Field; source?: SourceTag | null; id?: string }) {
   return (
-    <span id={id} className="mb-1.5 flex items-baseline gap-2">
-      <span className="text-[12.5px] font-medium text-muted">{field.label}</span>
-      {field.unit && <span className="font-mono text-[10.5px] text-faint">{field.unit}</span>}
+    <span id={id} className="mb-1.5 flex min-h-[18px] items-baseline gap-2">
+      <span className="text-[12.5px] font-medium leading-tight text-muted">{field.label}</span>
+      {field.unit && <span className="whitespace-nowrap font-mono text-[10.5px] text-faint">{field.unit}</span>}
       <span className="flex-1" />
       {source && <SourceTagChip src={source} />}
     </span>
   )
 }
 
+// Uniform 40px control height so inputs, selects and tri-states line up.
 const inputCls =
-  'w-full rounded-[6px] border border-line-strong bg-surface2 px-3 py-2 text-[14px] outline-none transition-colors focus:border-focus focus:bg-surface'
+  'w-full h-10 rounded-[6px] border border-line-strong bg-surface2 px-3 text-[14px] outline-none transition-colors focus:border-focus focus:bg-surface'
 
 export interface FieldProps {
   field: Field
@@ -91,7 +95,7 @@ export function VarField({ field, value, source, onChange }: FieldProps) {
 function TriState({ value, onChange, labelId }: { value: boolean | undefined; onChange: (v: VarValue | undefined) => void; labelId: string }) {
   const opts: [string, boolean | undefined][] = [['yes', true], ['no', false], ['—', undefined]]
   return (
-    <div className="inline-flex overflow-hidden rounded-[6px] border border-line-strong">
+    <div className="flex h-10 w-full overflow-hidden rounded-[6px] border border-line-strong">
       {opts.map(([lbl, val], i) => {
         const on = value === val || (value === undefined && val === undefined)
         return (
@@ -100,7 +104,7 @@ function TriState({ value, onChange, labelId }: { value: boolean | undefined; on
             aria-pressed={on} aria-labelledby={`${labelId} ${labelId}-${lbl}`} id={`${labelId}-${lbl}`}
             onClick={() => onChange(val)}
             className={cx(
-              'px-3.5 py-2 text-[13px] transition-colors',
+              'flex flex-1 items-center justify-center text-[13px] transition-colors',
               i < 2 && 'border-r border-line',
               on ? 'bg-accent text-on-accent' : 'bg-surface2 text-muted hover:text-ink',
             )}
@@ -119,7 +123,7 @@ function ChipMulti({ options, value, onChange, labelId }: { options: string[]; v
     onChange(next.length ? next : undefined)
   }
   return (
-    <div className="flex flex-wrap gap-2">
+    <div className="flex min-h-10 flex-wrap content-center items-center gap-2">
       {options.map((o) => {
         const on = value.includes(o)
         return (

@@ -143,7 +143,7 @@ export function Tool() {
 
       <div className="overflow-hidden rounded-[14px]">
         {/* frame header — step markers */}
-        <nav aria-label="Workflow steps" className="flex flex-wrap items-center gap-x-6 gap-y-3 border-b border-line px-5 py-3.5 sm:px-6">
+        <nav aria-label="Workflow steps" className="flex flex-wrap items-center gap-x-4 gap-y-3 border-b border-line px-5 py-3.5 sm:gap-x-6 sm:px-6 md:px-7">
           {stepDefs.map((s, i) => (
             <button key={s.n} type="button"
               onClick={() => { if (canGo(i)) setStep((i + 1) as Step) }}
@@ -207,7 +207,7 @@ function StepReports(props: {
   onExtract: () => void; onSkip: () => void; onApplyRedaction: (n: string, p: string) => void
 }) {
   const [menuOpen, setMenuOpen] = useState(false)
-  const ta = 'scroll min-h-[130px] w-full resize-y rounded-[8px] border border-line-strong bg-surface2 px-3.5 py-3 text-[14px] leading-[1.6] outline-none transition-colors focus:border-focus focus:bg-surface'
+  const ta = 'scroll min-h-[130px] w-full resize-y rounded-[6px] border border-line-strong bg-surface2 px-3.5 py-3 text-[14px] leading-[1.6] outline-none transition-colors focus:border-focus focus:bg-surface'
   return (
     <div className="grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
       <div>
@@ -245,7 +245,7 @@ function StepReports(props: {
 
         <DeidPanel note={props.note} path={props.path} onApplyRedaction={props.onApplyRedaction} />
 
-        <label className="mt-4 flex cursor-pointer items-start gap-3 rounded-[8px] border border-line-strong bg-surface px-4 py-3.5">
+        <label className="mt-4 flex cursor-pointer items-start gap-3 rounded-[8px] border border-line-strong bg-surface px-4 py-3">
           <input type="checkbox" checked={props.attested} onChange={(e) => props.setAttested(e.target.checked)} className="mt-0.5 h-[18px] w-[18px] shrink-0 accent-accent" />
           <span className="text-[13px] text-muted"><strong className="text-ink">I confirm this text is de-identified.</strong> It contains no names, MRNs, dates of birth, contact details or other direct identifiers, and I am authorized to process it with a third-party model.</span>
         </label>
@@ -270,7 +270,7 @@ function StepReports(props: {
         )}
       </div>
 
-      <aside className="rounded-[10px] border border-line bg-surface2/60 p-5">
+      <aside className="rounded-[10px] border border-line bg-surface2 p-5">
         <Eyebrow>How it works</Eyebrow>
         <ol className="mt-3 space-y-3 text-[13px] text-muted">
           {[
@@ -320,7 +320,7 @@ function StepVariables({ form, setForm, extracted, onFile, lastExtract, onBack, 
       </p>
 
       {extractedKeys.length > 0 && (
-        <div className="mt-4 rounded-[10px] border border-line bg-surface2/60 p-4">
+        <div className="mt-4 rounded-[10px] border border-line bg-surface2 p-4">
           {lastExtract && <Eyebrow>Extracted by {lastExtract.provider} · {lastExtract.model}</Eyebrow>}
           {extracted.impression && <p className="mt-2 text-[13px] text-muted"><strong className="text-ink">Report impression:</strong> {extracted.impression}</p>}
           {extracted.rationale && <p className="mt-1.5 text-[12.5px] text-muted"><strong className="text-ink">Model rationale:</strong> {extracted.rationale}</p>}
@@ -328,7 +328,7 @@ function StepVariables({ form, setForm, extracted, onFile, lastExtract, onBack, 
         </div>
       )}
 
-      <div className="mt-5 grid gap-5 md:grid-cols-2">
+      <div className="mt-5 grid gap-5 lg:grid-cols-2">
         {GROUP_ORDER.map((group) => (
           <div key={group} className="rounded-[10px] border border-line bg-surface">
             <div className="border-b border-line px-4 py-3"><h4 className="text-[14px] font-semibold">{GROUP_LABEL[group]}</h4></div>

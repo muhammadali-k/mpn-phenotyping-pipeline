@@ -58,6 +58,8 @@
   --c-accent-hover: #0A626B;
   --c-accent-2: #0B5563;
   --c-accent-soft: rgba(14, 124, 134, 0.08);
+  --c-selection: rgba(14, 124, 134, 0.16);
+  --c-scrim: rgba(20, 24, 31, 0.55);
   --c-on-accent: #FFFFFF;
   --c-bloom: #8FD6DB;
   --c-focus: #0E7C86;
@@ -85,6 +87,8 @@
   --c-accent-hover: #4FD6E0;
   --c-accent-2: #4FD6E0;
   --c-accent-soft: rgba(44, 194, 206, 0.12);
+  --c-selection: rgba(44, 194, 206, 0.30);
+  --c-scrim: rgba(0, 0, 0, 0.62);
   --c-on-accent: #04161A;
   --c-bloom: #12494E;
   --c-focus: #2CC2CE;
@@ -116,13 +120,17 @@
     text-rendering: optimizeLegibility;
     transition: background-color 0.3s var(--ease-out), color 0.3s var(--ease-out);
   }
-  ::selection { background: var(--c-accent-soft); color: var(--c-ink); }
+  ::selection { background: var(--c-selection); color: var(--c-ink); }
 
   h1, h2, h3, h4 { margin: 0; font-weight: 500; }
   p { margin: 0; }
   a { color: inherit; text-decoration: none; }
   button { font-family: inherit; color: inherit; background: none; border: none; cursor: pointer; }
   input, textarea, select { font-family: inherit; color: inherit; }
+  /* no OS spinner chrome on number fields — values are typed/pasted from reports */
+  input[type="number"] { -moz-appearance: textfield; }
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
 }
 
 /* every numeric surface aligns */

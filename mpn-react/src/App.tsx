@@ -15,11 +15,11 @@ function ToolSection() {
           <div className="mb-2 flex items-center gap-3">
             <Eyebrow>The tool</Eyebrow>
             <span className="h-px w-8 bg-line-strong" aria-hidden />
-            <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-faint">De-identified / synthetic text only</span>
+            <Eyebrow tone="faint">De-identified / synthetic text only</Eyebrow>
           </div>
         </Reveal>
         <Reveal delay={0.05}>
-          <h2 className="mb-8 max-w-[24ch] font-display text-[34px] leading-[1.08] tracking-[-0.02em] sm:text-[42px]">
+          <h2 className="mb-8 max-w-[24ch] font-display text-[36px] leading-[1.08] tracking-[-0.02em] sm:text-[44px]">
             Paste a note. Watch it become a sourced diagnosis.
           </h2>
         </Reveal>
